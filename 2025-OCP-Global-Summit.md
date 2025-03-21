@@ -11,14 +11,18 @@ At the 2024 OCP Global Summit the DMTF hosted a well-attended [Manageability Wor
 * Projects that use libspdm
    * Arm Realm Management Monitor reference implementation.
    * QEMU
-* libspdm Architecture and Dependencies
+* Architecture and Dependencies
    * Core libraries like `spdm_responder_lib`.
    * Cryptography libraries.
-* Development of the Library
+* Development
    * Release process and schedule.
    * Contributors and their companies.
 * Testing and Security
-   * 
+   * Unit and fuzz testing.
+   * Static analysis.
+   * Formal verification.
+   * Offensive security activities.
+   * CVEs.
 * Relationship with SPDM Working Group
    * Development of libspdm highlighted many issues in specification.
    * All work is done in GitHub which makes it straightforward to cross-reference code issues and specification issues.
