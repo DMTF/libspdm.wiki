@@ -9,6 +9,7 @@ At the 2024 OCP Global Summit the DMTF hosted a well-attended [Manageability Wor
    * Donation to DMTF and formation of the SPDM Code Task Force.
    * Overview of releases.
 * Projects that use libspdm
+   * edk2
    * Arm Realm Management Monitor reference implementation.
    * QEMU
 * Architecture and Dependencies
