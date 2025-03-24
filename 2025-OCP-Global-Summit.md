@@ -5,11 +5,11 @@ At the 2024 OCP Global Summit the DMTF hosted a well-attended [Manageability Wor
 # Presentation Outline for Security Track
 
 * History
-   * Initial development by [@jyao1](https://github.com/jyao1) on [openspdm](https://github.com/jyao1/openspdm).
+   * Initial development by [@jyao1](https://github.com/jyao1) on [openspdm](https://github.com/jyao1/openspdm) in 2020.
    * Donation to DMTF and formation of the SPDM Code Task Force.
    * Overview of releases.
 * Projects that use libspdm
-   * edk2
+   * UEFI reference implementation - edk2
    * Arm Realm Management Monitor reference implementation.
    * QEMU
 * Architecture and Dependencies
