@@ -8,6 +8,10 @@ At the 2024 OCP Global Summit the DMTF hosted a well-attended [Manageability Wor
 
 libspdm is the DMTF's reference implementation of the Security Protocol and Data Model (SPDM) and its related specifications. While its development began in 2020 as a proof-of-concept of the SPDM specification, the repository has since grown in features, robustness, and adoption to become a substantial open source project that is utilized by many companies and other open source projects. This high-level talk presents the history of libspdm, its architecture and development processes, and its contributions back to SPDM specifications. It also covers security issues and vulnerabilities and the ways in which they were handled. Finally, it looks forward to new technologies such as the implementation of post-quantum cryptography in SPDM.
 
+# Status
+
+**[19-Aug-2025]** The presentation has been allocated ten minutes for the DMTF Manageability Workshop at OCP Summit 2025, so it needs to be high-level and sized appropriately.
+
 # Outline
 
 * History
