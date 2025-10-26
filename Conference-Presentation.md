@@ -12,6 +12,8 @@ libspdm is the DMTF's reference implementation of the Security Protocol and Data
 
 **[19-Aug-2025]** The presentation has been allocated ten minutes for the DMTF Manageability Workshop at OCP Summit 2025, so it needs to be high-level and sized appropriately.
 
+**[26-Oct-2025]** The presentation was delivered on 13-Oct-2025 and is [now available to view on YouTube](https://youtu.be/Cs8krXCP_6c?list=PLAG-eekRQBSjiHyhrr3_y-BYbaf-ISBKU&t=318).
+
 # Outline
 
 * History
